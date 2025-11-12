@@ -1,0 +1,39 @@
+/* AI Tone Button */
+.ai-tone-button {
+    background: #f1f3f4 !important;
+    color: #5f6368 !important;
+    border: 1px solid #dadce0 !important;
+}
+
+.ai-tone-button:hover {
+    background: #e8f0fe !important;
+    color: #1a73e8 !important;
+    border-color: #1a73e8 !important;
+}
+
+/* AI Reply Button */
+.ai-reply-button {
+    background: #1a73e8 !important;
+    color: white !important;
+}
+
+.ai-reply-button:hover {
+    background: #1669d9 !important;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.3) !important;
+}
+
+/* Tone Dropdown */
+.ai-tone-dropdown {
+    font-family: 'Google Sans', Roboto, sans-serif;
+}
+
+.ai-tone-item:hover {
+    background: #f1f3f4 !important;
+}
+
+/* Selected tone indicator */
+.ai-tone-item[data-selected="true"] {
+    background: #e8f0fe !important;
+    color: #1a73e8 !important;
+    font-weight: 500;
+}
